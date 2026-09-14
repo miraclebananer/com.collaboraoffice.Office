@@ -10,7 +10,10 @@
   ],
   "separate-locales": false,
   "sdk-extensions": [
-    "org.freedesktop.Sdk.Extension.node20/x86_64/25.08"
+    {
+      "name": "org.freedesktop.Sdk.Extension.node20",
+      "full": "org.freedesktop.Sdk.Extension.node20/x86_64/25.08"
+    }
   ],
   "command": "coda-qt",
   "finish-args": [
