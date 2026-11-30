@@ -5,9 +5,6 @@
   "sdk": "org.kde.Sdk",
   "base": "io.qt.qtwebengine.BaseApp",
   "base-version": "6.11",
-#  "base-extensions": [
-#    "io.qt.qtwebengine.BaseApp.Debug"
-#  ],
   "separate-locales": false,
   "sdk-extensions": [
     {
